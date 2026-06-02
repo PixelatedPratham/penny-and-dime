@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Expense Categories · Penny & Dime</title>
+    <meta name="description" content="Organize spending with expense categories, examples, analysis, and a monthly expense chart." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <a class="notice" href="#breakdown"><span>Bring clarity to your monthly spending.</span><span class="notice-arrow">→</span></a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Penny & Dime home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span><span>penny & dime</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><button class="nav-pill resources-toggle" type="button" aria-expanded="false">Resources <span class="chevron" aria-hidden="true">▾</span></button><a class="nav-pill" href="about.html">About</a><a class="nav-pill" href="contact.html">Contact</a></nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle theme" aria-pressed="false">🌙</button>
+      <button class="mobile-menu" type="button" aria-label="Open menu" aria-expanded="false"><b aria-hidden="true">☰</b><span></span><span></span></button>
+      <div class="resources-menu" aria-hidden="true"><a href="budgeting-basics.html">Budgeting Basics</a><a href="savings-goals.html">Savings Goals</a><a href="expense-categories.html">Expense Categories</a><a href="financial-tips.html">Financial Tips</a><a href="resources.html">Resources</a><a href="faq.html">FAQ</a></div>
+    </header>
+    <main>
+      <section class="hero"><div class="hero-copy"><h1>Put every dollar into a meaningful category.</h1><p>Expense Categories helps you organize spending, reduce clutter, and make monthly reviews productive.</p><a class="primary-button" href="#analysis"><span class="agent-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>See the analysis</a></div><canvas id="ribbonCanvas" aria-hidden="true"></canvas></section>
+      <section class="section-intro" id="breakdown"><h2>Spending breakdown</h2><p>Choose categories that give useful insight without overwhelming your review.</p></section>
+      <section class="feature-grid"><article><p class="eyebrow">Essentials</p><h3>Housing, utilities, and transport</h3><p>These costs are the foundation of your monthly plan.</p></article><article><p class="eyebrow">Lifestyle</p><h3>Dining, entertainment, and subscriptions</h3><p>Keep these categories intentional and flexible.</p></article><article><p class="eyebrow">Savings</p><h3>Goals and emergency funds</h3><p>Separate savings from regular spending for clarity.</p></article></section>
+      <section class="category-cards"><div class="section-intro"><h2>Category examples</h2><p>Use broad labels that still give you a strong review structure.</p></div><div class="feature-grid"><article><p class="eyebrow">Housing</p><h3>Rent & utilities</h3><p>Plan for consistent core costs.</p></article><article><p class="eyebrow">Essentials</p><h3>Groceries & transport</h3><p>Keep everyday needs visible.</p></article><article><p class="eyebrow">Flex</p><h3>Dining & subscriptions</h3><p>Track discretionary spending with clear limits.</p></article></div></section>
+      <section class="analysis" id="analysis"><div class="section-intro"><h2>Expense analysis</h2><p>Compare your top categories and identify where to focus adjustments.</p></div><div class="stats-band"><div class="stat-card"><strong>34%</strong><span>of spending goes to essentials after housing.</span></div><div class="stat-card"><strong>18%</strong><span>is used for flex categories like dining.</span></div><div class="stat-card"><strong>14%</strong><span>is set aside for savings and goals.</span></div></div></section>
+      <section class="chart-grid"><div><h3>Monthly expense chart</h3><div class="bar-chart"><div class="bar" style="--height: 72%"><span>Essentials</span></div><div class="bar" style="--height: 58%"><span>Housing</span></div><div class="bar" style="--height: 39%"><span>Flex</span></div><div class="bar" style="--height: 18%"><span>Savings</span></div></div></div></section>
+    </main>
+    <footer class="footer"><div class="footer-column footer-brand"><span>penny & dime</span><p>Financial literacy resources for goal-driven saving and spending.</p></div><div class="footer-column"><strong>Quick links</strong><a href="index.html">Home</a><a href="about.html">About</a><a href="budgeting-basics.html">Budgeting Basics</a><a href="savings-goals.html">Savings Goals</a></div><div class="footer-column"><strong>Connect</strong><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:hello@pennyanddime.com">Email</a></div><div class="footer-column"><strong>Follow</strong><a href="https://www.linkedin.com/in/pixelatedpratham" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/PixelatedPratham" target="_blank" rel="noopener noreferrer">GitHub</a></div><div class="footer-copy">© 2026 Penny & Dime. All rights reserved.</div></footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

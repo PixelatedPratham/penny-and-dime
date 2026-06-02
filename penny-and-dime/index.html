@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Penny & Dime</title>
+    <meta name="description" content="Penny & Dime is a complete finance platform for budgeting, saving, spending, and financial literacy." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <a class="notice" href="#key-stats">
+      <span>Essential insights for your financial plan.</span>
+      <span class="notice-arrow">→</span>
+    </a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Penny & Dime home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>
+        <span>penny & dime</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <button class="nav-pill resources-toggle" type="button" aria-expanded="false">Resources <span class="chevron" aria-hidden="true">▾</span></button>
+        <a class="nav-pill" href="about.html">About</a>
+        <a class="nav-pill" href="contact.html">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Toggle theme" aria-pressed="false">🌙</button>
+      <button class="mobile-menu" type="button" aria-label="Open menu" aria-expanded="false"><b aria-hidden="true">☰</b><span></span><span></span></button>
+      <div class="resources-menu" aria-hidden="true">
+        <a href="budgeting-basics.html">Budgeting Basics</a>
+        <a href="savings-goals.html">Savings Goals</a>
+        <a href="expense-categories.html">Expense Categories</a>
+        <a href="financial-tips.html">Financial Tips</a>
+        <a href="resources.html">Resources</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>Financial confidence begins with a clear plan.</h1>
+          <p>Penny & Dime combines budgeting guidance, savings strategy, and spending clarity in one calm, modern experience.</p>
+          <a class="primary-button" href="budgeting-basics.html"><span class="agent-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>Explore budgeting</a>
+        </div>
+        <canvas id="ribbonCanvas" aria-hidden="true"></canvas>
+      </section>
+
+      <section class="section-intro" id="key-stats">
+        <h2>Key principles from our planning framework</h2>
+        <p>See how budgeting, savings, and spending clarity support more confident financial decisions.</p>
+      </section>
+
+      <section class="stats-band">
+        <div class="stat-card"><strong>Clear structure</strong><span>Separate essentials, flexibility, and savings so every month feels more manageable.</span></div>
+        <div class="stat-card"><strong>Small milestones</strong><span>Track progress with realistic savings steps instead of overwhelming goals.</span></div>
+        <div class="stat-card"><strong>Regular review</strong><span>Check spending categories weekly to keep your plan aligned with real habits.</span></div>
+      </section>
+
+      <section class="feature-grid">
+        <article><p class="eyebrow">Budgeting</p><h3>Build plans that actually fit your lifestyle</h3><p>Use rules and categories so your budget works for you, not against you.</p></article>
+        <article><p class="eyebrow">Saving</p><h3>Turn goals into tangible progress</h3><p>Track milestones and contributions so each step feels achievable.</p></article>
+        <article><p class="eyebrow">Spending</p><h3>See the patterns behind your cash flow</h3><p>Organize expenses to find the best places to adjust.</p></article>
+      </section>
+
+      <section class="value-band">
+        <h2>Designed to help you act with confidence.</h2>
+        <p>We focus on clarity, consistency, and practical steps for everyday money management.</p>
+        <div class="value-grid"><div><strong>Clear</strong><span>Everything is easy to review.</span></div><div><strong>Practical</strong><span>Plans built around real habits.</span></div><div><strong>Balanced</strong><span>Goals and spending stay aligned.</span></div></div>
+      </section>
+
+      <section class="final-cta">
+        <div class="hand hand-left" aria-hidden="true"></div>
+        <div><h2>Start your next finance step today.</h2><a class="primary-button" href="savings-goals.html">Choose a savings goal</a></div>
+        <div class="hand hand-right" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-column footer-brand"><span>penny & dime</span><p>Financial literacy resources for goal-driven saving and spending.</p></div>
+      <div class="footer-column"><strong>Quick links</strong><a href="index.html">Home</a><a href="about.html">About</a><a href="budgeting-basics.html">Budgeting Basics</a><a href="savings-goals.html">Savings Goals</a></div>
+      <div class="footer-column"><strong>Connect</strong><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:hello@pennyanddime.com">Email</a></div>
+      <div class="footer-column"><strong>Follow</strong><a href="https://www.linkedin.com/in/pixelatedpratham" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/PixelatedPratham" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      <div class="footer-copy">© 2026 Penny & Dime. All rights reserved.</div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
