@@ -175,22 +175,22 @@ function initGraphLines() {
   if (!canvas) return;
   const height = canvas.clientHeight;
   const palette = [
-    ['#08365f', '#0b4f83'],
-    ['#b78f3b', '#d6a94b'],
-    ['#8aa994', '#9fc6a8'],
-    ['#6f8fa0', '#90a9bb'],
-    ['#0b4f83', '#8aa994']
+    ['#3A5A40', '#1C2024'],
+    ['#E28743', '#E28743'],
+    ['#87B393', '#3A5A40'],
+    ['#1C2024', '#3A5A40'],
+    ['#E1E0DD', '#E1E0DD']
   ];
 
   graphLines = [];
   for (let i = 0; i < 5; i += 1) {
-    const fBase = 0.003 + i * 0.0012;
-    const amplitude = height * (0.06 + i * 0.03);
-    const speed = 0.0006 + i * 0.00035;
-    const lineWidth = 1.4 + i * 0.6;
-    const alpha = 0.18 + i * 0.12;
+    const fBase = 0.001 + i * 0.0005;
+    const amplitude = height * (0.1 + i * 0.05);
+    const speed = 0.0003 + i * 0.0002;
+    const lineWidth = i === 1 ? 2 : 1 + i * 0.5;
+    const alpha = 0.3 + i * 0.15;
     const phase = Math.random() * Math.PI * 2;
-    const slope = (i - 2) * 0.02;
+    const slope = (i - 2) * 0.05;
     const color = palette[i % palette.length];
 
     graphLines.push({ fBase, amplitude, speed, lineWidth, alpha, phase, slope, color });
@@ -203,7 +203,7 @@ function drawGraphWaves(time = 0) {
   const height = canvas.clientHeight;
   context.clearRect(0, 0, width, height);
 
-  const centerY = height * 0.53;
+  const centerY = height * 0.5;
   const t = time * 0.001;
 
   context.save();
@@ -211,27 +211,19 @@ function drawGraphWaves(time = 0) {
 
   graphLines.forEach((line) => {
     context.beginPath();
-    const step = Math.max(6, Math.floor(width / 220));
-    let lastX = 0;
-    let lastY = 0;
-
-    for (let x = 0; x <= width; x += step) {
+    const step = Math.max(40, Math.floor(width / 15));
+    
+    for (let x = 0; x <= width + step; x += step) {
       const xNorm = x / width;
       const wave1 = Math.sin(x * line.fBase + line.phase + t * line.speed) * line.amplitude;
-      const wave2 = Math.sin(x * (line.fBase * 1.6) - line.phase * 0.7 + t * line.speed * 0.6) * (line.amplitude * 0.38);
+      const wave2 = Math.cos(x * (line.fBase * 1.3) - line.phase * 0.5 + t * line.speed * 0.8) * (line.amplitude * 0.5);
       const slopeOffset = (xNorm - 0.5) * height * line.slope;
       const y = centerY + wave1 + wave2 - slopeOffset;
 
       if (x === 0) {
         context.moveTo(x, y);
-        lastX = x;
-        lastY = y;
       } else {
-        const midX = (x + lastX) / 2;
-        const midY = (y + lastY) / 2;
-        context.quadraticCurveTo(lastX, lastY, midX, midY);
-        lastX = x;
-        lastY = y;
+        context.lineTo(x, y);
       }
     }
 
@@ -242,8 +234,8 @@ function drawGraphWaves(time = 0) {
     context.strokeStyle = gradient;
     context.lineWidth = line.lineWidth;
     context.globalAlpha = line.alpha;
-    context.lineJoin = 'round';
-    context.lineCap = 'round';
+    context.lineJoin = 'miter';
+    context.lineCap = 'butt';
     context.stroke();
     context.closePath();
   });
